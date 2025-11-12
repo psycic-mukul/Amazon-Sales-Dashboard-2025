@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milan Travels | Pan-India Chauffeur Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">
+          <span class="logo-mark">M</span>
+          <div>
+            <strong>Milan Travels</strong>
+            <small>Delhi · Nationwide Coverage</small>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#services">Fleet & Pricing</a>
+          <a href="#calculator">Fare Estimator</a>
+          <a href="#coverage">All-India Routes</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Delhi’s Trusted Partner for Pan-India Road Journeys</h1>
+        <p>
+          Book chauffeur-driven cars for corporate travel, family vacations, airport
+          transfers, and pilgrimages across India. Transparent per-kilometre billing,
+          toll handling, and daily driver allowance included.
+        </p>
+        <a class="cta" href="#calculator">Plan Your Trip</a>
+      </div>
+      <div class="hero-card">
+        <h2>Why Choose Milan Travels?</h2>
+        <ul>
+          <li>✔ Fleet of Sedans, SUVs, and Tempo Travellers</li>
+          <li>✔ Fixed per-km tariffs with zero hidden charges</li>
+          <li>✔ Experienced chauffeurs with pan-India permits</li>
+          <li>✔ 24×7 support desk based in Delhi</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section pricing">
+        <h2>Fleet & Standard Tariffs</h2>
+        <p class="section-intro">
+          Pricing includes Gurgaon, Noida, Ghaziabad pickups. Kilometer billing is
+          round-trip from Delhi. Toll, state tax, and parking are charged at actuals.
+        </p>
+        <div class="pricing-grid">
+          <article class="card">
+            <h3>Premium Sedan</h3>
+            <p class="price">₹12/km</p>
+            <ul>
+              <li>Toyota Etios, Maruti Ciaz, Honda City</li>
+              <li>Comfortable for 3 passengers with luggage</li>
+              <li>Air conditioning, bottled water, phone charging</li>
+              <li>Driver allowance: ₹300/day</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Luxury SUV</h3>
+            <p class="price">₹16/km</p>
+            <ul>
+              <li>Toyota Innova Crysta, Mahindra XUV700</li>
+              <li>Ideal for 5 passengers and long routes</li>
+              <li>Dual AC vents, captain seats on select models</li>
+              <li>Driver allowance: ₹400/day</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Tempo Traveller</h3>
+            <p class="price">₹22/km</p>
+            <ul>
+              <li>12, 17, and 20 seater options</li>
+              <li>Perfect for group tours and pilgrimages</li>
+              <li>Recliner seats, music system, luggage racks</li>
+              <li>Driver allowance: ₹500/day</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="calculator" class="section estimator">
+        <div class="estimator-intro">
+          <h2>Instant Fare Estimator</h2>
+          <p>
+            Share your approximate travel distance, expected tolls, and trip duration.
+            We’ll calculate a transparent estimate. Our team will confirm availability
+            and share the formal itinerary within 30 minutes.
+          </p>
+        </div>
+        <form class="estimator-form" aria-label="Fare Estimator">
+          <label>
+            Select Vehicle Category
+            <select id="vehicle" required>
+              <option value="" disabled selected>Select your vehicle</option>
+              <option value="sedan">Premium Sedan</option>
+              <option value="suv">Luxury SUV</option>
+              <option value="traveller">Tempo Traveller</option>
+            </select>
+          </label>
+          <label>
+            Total Planned Distance (km)
+            <input
+              type="number"
+              id="distance"
+              min="50"
+              step="1"
+              placeholder="e.g. 520"
+              required
+            />
+          </label>
+          <label>
+            Toll, Parking & Permit Estimate (₹)
+            <input
+              type="number"
+              id="toll"
+              min="0"
+              step="50"
+              placeholder="e.g. 1200"
+            />
+          </label>
+          <label>
+            Number of Travel Days
+            <input
+              type="number"
+              id="days"
+              min="1"
+              step="1"
+              value="1"
+              required
+            />
+          </label>
+          <button type="submit">Calculate Estimate</button>
+        </form>
+        <div id="estimate-output" class="estimate-output" aria-live="polite">
+          <p>Please fill the form to view your estimate.</p>
+        </div>
+      </section>
+
+      <section id="coverage" class="section coverage">
+        <h2>Pan-India Route Expertise</h2>
+        <div class="coverage-grid">
+          <article>
+            <h3>North & Central India</h3>
+            <p>
+              Shimla, Manali, Amritsar, Jaipur, Udaipur, Varanasi, Lucknow, Ayodhya,
+              Gwalior, Khajuraho and more. Perfect for weekend getaways and heritage
+              circuits.
+            </p>
+          </article>
+          <article>
+            <h3>Western & Southern India</h3>
+            <p>
+              Mumbai, Goa, Pune, Hyderabad, Bengaluru, Mysuru, Coorg, Ooty, Kochi,
+              Madurai, and beyond. Door-to-door service from Delhi with experienced
+              chauffeurs.
+            </p>
+          </article>
+          <article>
+            <h3>Eastern & Northeast India</h3>
+            <p>
+              Darjeeling, Gangtok, Kaziranga, Shillong, Tawang, and Kolkata circuits.
+              Fully assisted permits, hill-driving specialists, and dedicated travel
+              planners for each itinerary.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section highlights">
+        <h2>Service Highlights</h2>
+        <div class="highlights-grid">
+          <div>
+            <h3>Transparent Billing</h3>
+            <p>
+              Signed duty slips, GPS tracking, and e-bills for corporate compliance.
+              Per-kilometre rates are locked at the time of booking.
+            </p>
+          </div>
+          <div>
+            <h3>Dedicated Travel Desk</h3>
+            <p>
+              Our 24×7 Delhi operations desk coordinates chauffeurs, hotel check-ins,
+              and en-route assistance so you can focus on your journey.
+            </p>
+          </div>
+          <div>
+            <h3>Safety First</h3>
+            <p>
+              Sanitised vehicles, verified drivers, travel insurance options, and real
+              time itinerary updates shared with your family or office.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div>
+        <h2>Let’s Plan Your Next Road Trip</h2>
+        <p>
+          Milan Travels · 2nd Floor, Connaught Place, New Delhi 110001<br />
+          GSTIN: 07AAECM1234K1Z2 · All India Tourist Permit
+        </p>
+        <p>
+          Phone: <a href="tel:+911145001234">+91 11 4500 1234</a> ·
+          WhatsApp: <a href="https://wa.me/919899001234">+91 9899 001 234</a><br />
+          Email: <a href="mailto:trips@milantravels.in">trips@milantravels.in</a>
+        </p>
+      </div>
+      <form class="callback-form">
+        <h3>Request a Callback</h3>
+        <label>
+          Full Name
+          <input type="text" name="name" placeholder="e.g. Priya Sharma" />
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" name="phone" placeholder="e.g. +91 9871 234 567" />
+        </label>
+        <label>
+          Travel Window
+          <input type="text" name="dates" placeholder="e.g. 12–15 October" />
+        </label>
+        <button type="submit">Submit Request</button>
+        <small>
+          Our travel consultant will call within 15 minutes during business hours.
+        </small>
+      </form>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
