@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milan Travels | Pan-India Car Rentals from Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="topbar">
+        <div class="logo">Milan Travels</div>
+        <a class="cta" href="#booking">Book a Car</a>
+      </nav>
+      <div class="hero-content">
+        <h1>Delhi’s Trusted Car Rental for All-India Trips</h1>
+        <p>
+          Premium chauffeur-driven rides across every Indian state with transparent
+          kilometer-based pricing, professional drivers, and on-trip assistance.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#calculator">Estimate Your Fare</a>
+          <a class="button button-secondary" href="#fleet">Browse Fleet</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="highlight-strip">
+        <div class="highlight">
+          <span class="highlight-title">24x7 Support</span>
+          <span>Delhi HQ with nationwide network</span>
+        </div>
+        <div class="highlight">
+          <span class="highlight-title">Certified Drivers</span>
+          <span>Experienced, uniformed, multilingual chauffeurs</span>
+        </div>
+        <div class="highlight">
+          <span class="highlight-title">Clear Pricing</span>
+          <span>No hidden surcharges, tolls at actuals</span>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-header">
+          <h2>Why Ride with Milan Travels?</h2>
+          <p>Serving corporate and leisure travellers since 1998.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Pan-India Coverage</h3>
+            <p>
+              Start from Delhi NCR and explore any state across India. We manage
+              permits, state taxes, and logistics so you can focus on the journey.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Choice of Vehicles</h3>
+            <p>
+              Sedans, SUVs, MUVs, premium hatchbacks, and tempo travellers for
+              family vacations, pilgrimages, and corporate delegations.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Professional Drivers</h3>
+            <p>
+              Courteous chauffeurs trained in long-haul driving, equipped with
+              interstate documentation, and comfortable with English and Hindi.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="section-header">
+          <h2>Transparent Pricing Model</h2>
+          <p>Pay for what you use with per-kilometer billing.</p>
+        </div>
+        <div class="pricing-table">
+          <div class="pricing-card">
+            <h3>Sedan</h3>
+            <p class="price">₹12 / km</p>
+            <ul>
+              <li>Toyota Etios, Swift Dzire</li>
+              <li>Ideal for 1-4 travellers</li>
+              <li>AC included</li>
+            </ul>
+          </div>
+          <div class="pricing-card pricing-card-featured">
+            <h3>SUV</h3>
+            <p class="price">₹16 / km</p>
+            <ul>
+              <li>Toyota Innova Crysta, XUV700</li>
+              <li>Comfortable up to 6 travellers</li>
+              <li>Ample luggage space</li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <h3>Tempo Traveller</h3>
+            <p class="price">₹22 / km</p>
+            <ul>
+              <li>12, 17, 20-seater configurations</li>
+              <li>Family and group tours</li>
+              <li>Pushback seats &amp; music system</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pricing-notes">
+          <p><strong>Driver Allowance:</strong> ₹500 per day (covers meals &amp; stay)</p>
+          <p><strong>Toll, Parking &amp; State Permits:</strong> Charged as per actual receipts.</p>
+          <p><strong>Minimum Billing:</strong> 250 km per day for outstation trips.</p>
+        </div>
+      </section>
+
+      <section class="section" id="fleet">
+        <div class="section-header">
+          <h2>Our Fleet</h2>
+          <p>Every vehicle is GPS-enabled and sanitized before each trip.</p>
+        </div>
+        <div class="fleet-grid">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80" alt="Sedan car" />
+            <figcaption>Executive Sedans</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1526711657229-e7e080ed7aa5?auto=format&fit=crop&w=900&q=80" alt="SUV" />
+            <figcaption>Luxury SUVs</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="Tempo traveller" />
+            <figcaption>Tempo Travellers</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="calculator">
+        <div class="section-header">
+          <h2>Fare Estimator</h2>
+          <p>Get a quick estimate for your upcoming trip.</p>
+        </div>
+        <div class="calculator">
+          <form id="fare-form" novalidate>
+            <div class="form-group">
+              <label for="vehicle">Vehicle Type</label>
+              <select id="vehicle" required>
+                <option value="sedan">Sedan (₹12/km)</option>
+                <option value="suv">SUV (₹16/km)</option>
+                <option value="traveller">Tempo Traveller (₹22/km)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="distance">Total Distance (km)</label>
+              <input
+                type="number"
+                id="distance"
+                min="1"
+                step="1"
+                placeholder="e.g., 950"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="days">Number of Days</label>
+              <input
+                type="number"
+                id="days"
+                min="1"
+                step="1"
+                placeholder="e.g., 5"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="toll">Estimated Toll &amp; Parking (₹)</label>
+              <input
+                type="number"
+                id="toll"
+                min="0"
+                step="50"
+                placeholder="e.g., 1200"
+              />
+            </div>
+            <button type="submit" class="button">Calculate Fare</button>
+          </form>
+          <div class="fare-result" id="fare-result" aria-live="polite">
+            Enter trip details to view the estimate.
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="booking">
+        <div class="section-header">
+          <h2>Reserve Your Ride</h2>
+          <p>Share your plan and we’ll confirm within 30 minutes.</p>
+        </div>
+        <div class="booking-grid">
+          <form class="booking-form">
+            <div class="form-row">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 XXXXXXXXXX" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-row">
+              <label for="pickup">Pickup Date &amp; Time</label>
+              <input type="datetime-local" id="pickup" required />
+            </div>
+            <div class="form-row">
+              <label for="itinerary">Trip Itinerary</label>
+              <textarea
+                id="itinerary"
+                rows="4"
+                placeholder="Delhi - Jaipur - Udaipur - Delhi"
+              ></textarea>
+            </div>
+            <button type="submit" class="button">Submit Request</button>
+            <p class="form-note">Our travel consultant will call to finalize details.</p>
+          </form>
+          <aside class="booking-info">
+            <h3>Contact Milan Travels</h3>
+            <p>
+              <strong>Head Office:</strong><br />
+              2nd Floor, Milan House,<br />
+              Paharganj, New Delhi - 110055
+            </p>
+            <p>
+              <strong>Phone:</strong> <a href="tel:+919811223344">+91 9811 22 33 44</a><br />
+              <strong>Email:</strong> <a href="mailto:bookings@milantravels.in">bookings@milantravels.in</a>
+            </p>
+            <p>
+              <strong>Service Hours:</strong><br />
+              24/7 helpline for on-road support<br />
+              Office hours 9:00 AM – 8:00 PM IST
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Milan Travels. All rights reserved.</p>
+      <p><a href="#top">Back to top</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
